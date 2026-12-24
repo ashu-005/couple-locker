@@ -6,8 +6,6 @@ Couple Locker is a web application that allows two people to create shared savin
 
 Users can create a savings locker, invite their partner using their mobile number, manage invitations, track contributions, and monitor their progress toward a financial goal.
 
-🌐 **Live Demo:** https://couple-locker.vercel.app
-
 📂 **Repository:** https://github.com/ashu-005/couple-locker
 
 ---
