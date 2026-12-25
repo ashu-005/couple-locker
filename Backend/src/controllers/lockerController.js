@@ -9,6 +9,7 @@ const createLocker = async (req, res) => {
         const partner = await User.findOne({ mobile: partnerMobile });
 
         if (!partner) {
+            
             return res.status(404).json({ message: "Partner not found" });
         }
 
